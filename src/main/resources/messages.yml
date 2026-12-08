@@ -1,0 +1,23 @@
+# MiniMessage 消息。<value> 由代码安全替换；修改后完整重启生效。
+# 前置未安装或未启用，value 为插件名。
+missing-dependency: '<red>[酒品回收] 缺少或未启用 <value>，桥接已停用。</red>'
+# 配置品质应为 1~10，且最低不大于最高。
+invalid-config: '<red>[酒品回收] 配置无效，请检查 config.yml 的钩子名称与品质范围。</red>'
+# API 版本不兼容或尚未初始化，value 为错误类型。
+invalid-api: '<red>[酒品回收] 前置公开 API 不可用：<value>，桥接已停用。</red>'
+# 旧钩子无法公开注销，热重载后需完整重启。
+duplicate-hook: '<red>[酒品回收] 钩子 <value> 已存在，请完整重启服务器后加载。</red>'
+# 成功注册钩子名称。
+enabled: '<green>[酒品回收] 已注册 <value>；商品会严格区分酒种和品质。</green>'
+# 只回收不售卖，无论从哪个菜单/指令进入都拒绝购买。
+sell-only: '<red>酒类商店只回收，不售卖。</red>'
+# 同一玩家交易重入被拦截，下一tick自动解锁。
+transaction-busy: '<yellow>上笔回收正在处理，请稍后重试。</yellow>'
+# 本种酒十档品质的总额度；value为已用/总额。
+quota-reached: '<red>这种酒今日回收已达限额（<value>），十档品质共用额度。</red>'
+# 产品结构、十档价格或重置配置不完整时拒绝结算。
+invalid-shop: '<red>回收商店配置不完整，已取消本次交易，请联系管理员。</red>'
+# 酒品配方不存在、无效或为负酒精度解酒饮品。
+excluded-drink: '<red>该饮品不在回收范围，解酒饮品不回收。</red>'
+# 商店仍在读取玩家缓存，不在事件中等待IO。
+cache-not-ready: '<yellow>你的商店数据正在加载，请稍后再试。</yellow>'

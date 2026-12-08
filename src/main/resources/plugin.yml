@@ -1,0 +1,11 @@
+# 开发者、组织与桥接插件入口；仅打包自身代码。
+name: CloudBreweryShop
+version: '${version}'
+main: cn.cloudxmc.breweryshop.CloudBreweryShopPlugin
+# 目标 Shiroha/Folia 26.3，加载声明不代表独立验收。
+api-version: '26.3'
+folia-supported: true
+authors: [xWtree]
+website: https://github.com/CloudXmc
+# 前置由服务器提供，软依赖允许缺失时输出中文原因并安全停用。
+softdepend: [BreweryX, UltimateShop, PlaceholderAPI]

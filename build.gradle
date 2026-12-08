@@ -1,0 +1,7 @@
+plugins { id 'java' }
+group = 'cn.cloudxmc'
+version = '1.2.4'
+java { toolchain { languageVersion = JavaLanguageVersion.of(25) } }
+dependencies { compileOnly fileTree(dir: 'lib', include: ['*.jar']) }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+processResources { filesMatching('plugin.yml') { expand(version: project.version) } }

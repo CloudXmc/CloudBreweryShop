@@ -1,0 +1,12 @@
+# CloudBreweryShop 配置
+# 本文件只控制桥接钩子的名称和允许识别的 BreweryX 品质范围。
+# 商店价格、每日限额和菜单请在 UltimateShop 的 shops/menus 文件中配置。
+
+# UltimateShop 商品中的 hook-plugin 名称，必须与酒类商店 YAML 保持一致。
+hook-plugin: 'CloudBrewery'
+
+# 允许回收的最低 BreweryX 品质，范围 1~10。
+minimum-quality: 1
+
+# 允许回收的最高 BreweryX 品质，范围 1~10。
+maximum-quality: 10
